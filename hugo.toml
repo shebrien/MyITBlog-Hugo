@@ -1,7 +1,7 @@
 baseURL = 'https://blog.binshebrain.com/'
-title = 'The Boring Details'
+title = "Bin Shebrain's Technical Blog"
 locale = 'en-uk'
-theme = 'ananke'
+theme = 'PaperMod'
 [frontmatter]
   date = ['date', ':filename', ':default']
 
@@ -10,4 +10,34 @@ theme = 'ananke'
 
 [markup.highlight]
   style = 'github-dark'
-  noClasses = true
+  noClasses = false
+
+[params]
+  defaultTheme = "auto"       # "dark", "light", or "auto" (follows visitor OS/browser setting)
+  ShowCodeCopyButtons = true
+  ShowReadingTime = true
+  ShowToc = true
+  TocOpen = false          # Set to true if you want the ToC expanded by default
+  ShowBreadCrumbs = true
+  ShowPostNavLinks = true
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[[menu.main]]
+  identifier = "archives"
+  name = "Archives"
+  url = "/archives/"
+  weight = 10
+
+[[menu.main]]
+  identifier = "tags"
+  name = "Tags"
+  url = "/tags/"
+  weight = 20
+
+[[menu.main]]
+  identifier = "search"
+  name = "Search"
+  url = "/search/"
+  weight = 30
