@@ -1,0 +1,13 @@
+baseURL = 'https://example.workers.dev/'
+title = 'Engineering Notes'
+locale = 'en-us'
+theme = 'ananke'
+[frontmatter]
+  date = ['date', ':filename', ':default']
+
+[permalinks.page]
+  posts = '/:year/:month/:day/:slug/'
+
+[markup.highlight]
+  style = 'github-dark'
+  noClasses = true
