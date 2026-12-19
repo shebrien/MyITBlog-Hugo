@@ -2,8 +2,15 @@
   "$schema": "https://unpkg.com/wrangler/config-schema.json",
   "name": "myitblog-hugo",
   "compatibility_date": "2026-12-19",
+  "workers_dev": false,
   "assets": {
     "directory": "./public",
     "not_found_handling": "404-page"
-  }
+  },
+  "routes": [
+    {
+      "pattern": "blog.binshebrain.com",
+      "custom_domain": true
+    }
+  ]
 }

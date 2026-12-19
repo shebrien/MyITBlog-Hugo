@@ -1,6 +1,6 @@
-baseURL = 'https://example.workers.dev/'
-title = 'Engineering Notes'
-locale = 'en-us'
+baseURL = 'https://blog.binshebrain.com/'
+title = 'The Boring Details'
+locale = 'en-uk'
 theme = 'ananke'
 [frontmatter]
   date = ['date', ':filename', ':default']
