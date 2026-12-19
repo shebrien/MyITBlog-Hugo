@@ -1,6 +1,6 @@
 {
   "$schema": "https://unpkg.com/wrangler/config-schema.json",
-  "name": "MyITBlog-Hugo",
+  "name": "myitblog-hugo",
   "compatibility_date": "2026-12-19",
   "assets": {
     "directory": "./public",
